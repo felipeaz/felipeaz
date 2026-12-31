@@ -1,4 +1,4 @@
-# Hi there, Welcome to my Github!
+# Hey, Welcome to my Github!
 
 <div>
 My name is Felipe, I have been a Back-end Developer since 2017. This is my personal spot where I use my imagination and skills to create amazing applications and implement everything I learn 🚀
